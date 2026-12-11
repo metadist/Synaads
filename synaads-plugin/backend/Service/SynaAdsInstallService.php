@@ -42,7 +42,7 @@ final readonly class SynaAdsInstallService
             ],
             'platforms' => ['google', 'linkedin'],
             'ctas' => [
-                ['type' => 'register', 'label' => 'Start Free Trial', 'url' => 'https://web.synaplan.com/register'],
+                ['type' => 'register', 'label' => 'See Plans', 'url' => 'https://www.synaplan.com/pricing'],
                 ['type' => 'email', 'label' => 'Contact Sales', 'url' => 'mailto:info@metadist.de?subject=Synaplan%20Demo'],
             ],
             'tracking' => [

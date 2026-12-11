@@ -983,7 +983,7 @@ Output as valid JSON only (no markdown):
     {"metric": "Conversion rate", "target": ">3%", "platform": "Landing page"}
   ],
   "cta_suggestions": [
-    {"type": "register", "label": "Start Free Trial", "url_path": "/register"},
+    {"type": "register", "label": "Get Started", "url_path": "/pricing"},
     {"type": "email", "label": "Contact Sales", "url_path": "mailto:sales@example.com"}
   ]
 }

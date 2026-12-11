@@ -638,7 +638,7 @@ export default {
         style_preset: 'parallax',
         languages: ['en'],
         platforms: ['google'],
-        ctas: [{ type: 'register', label: 'Start Free Trial', url: '' }],
+        ctas: [{ type: 'register', label: 'Get Started', url: '' }],
       }
 
       root.append(
@@ -738,7 +738,7 @@ export default {
           toast('Please add a primary target URL', true)
           return
         }
-        const ctas = [{ type: 'register', label: 'Start Free Trial', url: ctaUrl }]
+        const ctas = [{ type: 'register', label: 'Get Started', url: ctaUrl }]
         const body = {
           slug: form.slug,
           title: form.title,
@@ -1671,7 +1671,7 @@ export default {
               h('div', { style: { fontSize: '10px', color: 'var(--txt-secondary)', marginBottom: '2px' } }, 'Type'),
               selectInput(ctaTypes.map(t => t.code), f.ctas[i].type || (i === 0 ? 'register' : ''), v => f.ctas[i].type = v),
             ),
-            h('div', { style: { width: '160px', flexShrink: 0 } }, fieldInline('Button Text', f.ctas[i].label, v => f.ctas[i].label = v, i === 0 ? 'Start Free Trial' : 'Book a Demo')),
+            h('div', { style: { width: '160px', flexShrink: 0 } }, fieldInline('Button Text', f.ctas[i].label, v => f.ctas[i].label = v, i === 0 ? 'Get Started' : 'Book a Demo')),
             h('div', { className: 'mk-grow' }, fieldInline('URL', f.ctas[i].url, v => f.ctas[i].url = v, i === 0 ? 'https://...' : 'mailto:...')),
           ),
         ))
