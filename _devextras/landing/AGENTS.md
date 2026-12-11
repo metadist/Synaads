@@ -17,7 +17,7 @@ For each campaign directory (e.g., `any-model/`), the following structure is REQ
         *   Must be mobile-ready and vertical.
         *   Must follow the "Poster" style (see `synaplan-marketing/jobs/` for reference).
         *   Must include Open Graph and Twitter card meta tags.
-        *   Must have a clear Call to Action (CTA) pointing to `https://web.synaplan.com/register`.
+        *   Must have a clear Call to Action (CTA) pointing to the pricing page, `https://www.synaplan.com/pricing`.
         *   Must include the "Synaplan" branding and mascot.
     *   **`keywords.txt`**:
         *   A list of keywords for marketing (Google Ads, Bing Ads).
@@ -32,7 +32,7 @@ For each campaign directory (e.g., `any-model/`), the following structure is REQ
     *   Sub-headline: Explains the value proposition.
     *   Buzzwords: Background animated buzzwords relevant to the topic.
     *   Body: 3-4 sections explaining the benefits (What, Why, How).
-    *   CTA: "Get Started", "Sign Up Free", etc.
+    *   CTA: "Get Started", "See Plans", etc. Never promise a free account or a free trial.
 *   **Tracking**: Ensure analytics/tracking scripts are included (to be defined).
 
 ## Automation & Workflow
