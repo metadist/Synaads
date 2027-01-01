@@ -2707,6 +2707,17 @@ class SynaAdsController extends AbstractController
             ],
         );
 
+        // Keep the message allowance, but don't let recordUsage estimate tokens
+        // from the text again when AiFacade already metered this call.
+        if (true === ($response['facade_metered'] ?? false)) {
+            $this->rateLimitService->recordUsage($user, 'MESSAGES', [
+                'source' => 'SYNAADS',
+                'facade_metered' => true,
+            ]);
+
+            return $response;
+        }
+
         $inputText = implode("\n\n", array_map(
             static fn (array $message): string => sprintf(
                 '%s: %s',
@@ -2719,6 +2730,8 @@ class SynaAdsController extends AbstractController
         $this->rateLimitService->recordUsage($user, 'MESSAGES', [
             'provider' => $response['provider'] ?? $provider ?? '',
             'model' => $response['model'] ?? $modelName ?? '',
+            'model_id' => $modelId,
+            'usage' => is_array($response['usage'] ?? null) ? $response['usage'] : [],
             'input_text' => $inputText,
             'response_text' => (string) ($response['content'] ?? ''),
             'source' => 'SYNAADS',
